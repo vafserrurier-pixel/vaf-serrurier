@@ -187,7 +187,13 @@ export default function PorteQuiClaquePage() {
                 <ol className="list-decimal pl-5 flex flex-col gap-1.5 text-slate leading-relaxed">
                   <li>Actionnez la poignée : si elle descend et remonte librement, rien n&apos;est verrouillé.</li>
                   <li>Regardez si la clé était réellement tournée avant que la porte ne se referme.</li>
-                  <li>Cherchez un accès alternatif (fenêtre, porte de service) avant d&apos;appeler en urgence.</li>
+                  <li>
+                    Cherchez un accès alternatif (fenêtre, porte de service) avant d&apos;
+                    <Link href="/urgence-serrurier-nice/" className="text-steel underline">
+                      appeler en urgence
+                    </Link>
+                    .
+                  </li>
                 </ol>
               </div>
             </div>

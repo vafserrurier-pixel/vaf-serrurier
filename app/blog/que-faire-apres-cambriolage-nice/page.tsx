@@ -281,7 +281,11 @@ export default function QueFaireApresUnCambriolagePage() {
                   Une solution temporaire, dans l&apos;heure
                 </h3>
                 <p className="text-slate leading-relaxed">
-                  Je peux intervenir 24h/24 pour une{" "}
+                  Je peux{" "}
+                  <Link href="/urgence-serrurier-nice/" className="text-steel underline">
+                    intervenir 24h/24
+                  </Link>{" "}
+                  pour une{" "}
                   <Link href="/mise-en-securite-apres-effraction-nice/" className="text-steel underline">
                     mise en sécurité immédiate
                   </Link>{" "}

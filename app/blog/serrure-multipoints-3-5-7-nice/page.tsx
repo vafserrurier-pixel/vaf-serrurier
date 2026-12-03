@@ -310,7 +310,11 @@ export default function SerrureMultipointsPage() {
                 C&apos;est pour ça que je vérifie toujours
                 l&apos;état du cadre avant de recommander un niveau de serrure : parfois,
                 renforcer la gâche ou consolider le chambranle apporte plus de sécurité
-                réelle qu&apos;ajouter des points de fermeture. Dans les cas les plus dégradés,
+                réelle qu&apos;ajouter des points de fermeture. Si la porte elle-même est saine, un{" "}
+                <Link href="/blindage-porte-nice/" className="text-steel underline">
+                  blindage de la porte existante
+                </Link>{" "}
+                renforce le cadre et le battant sans la remplacer. Dans les cas les plus dégradés,
                 un{" "}
                 <Link href="/installation-porte-blindee-nice/" className="text-steel underline">
                   bloc-porte blindé neuf
