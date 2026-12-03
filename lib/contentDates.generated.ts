@@ -11,6 +11,7 @@ export const contentDates: Record<string, string> = {
   "/blindage-porte-nice/": "2026-10-17T19:58:26+02:00",
   "/blog/arnaque-serrurier-nice-comment-eviter/": "2026-10-29",
   "/blog/certification-a2p-serrure-nice/": "2026-09-12",
+  "/blog/changement-serrure-entre-locataires-agence-nice/": "2026-12-03",
   "/blog/changer-serrure-separation-divorce/": "2026-09-18",
   "/blog/cle-cassee-serrure-que-faire-nice/": "2026-10-17",
   "/blog/cles-perdues-que-faire-nice/": "2026-10-24",

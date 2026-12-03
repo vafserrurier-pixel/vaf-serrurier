@@ -23,6 +23,20 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    href: "/blog/changement-serrure-entre-locataires-agence-nice/",
+    title: "Changement de serrure entre deux locataires à Nice : ce que les agences doivent prévoir",
+    excerpt:
+      "Entre deux locataires, changez le cylindre dès que vous ne pouvez pas être sûr que toutes les clés sont revenues : un jeu non rendu, un double fait par l'ancien occupant, une carte de cylindre introuvable. Le bon moment, c'est entre l'état des lieux de sortie et l'arrivée du nouveau locataire, pour qu'il reçoive des clés que personne d'autre n'a eues.",
+    category: "Conseil pratique",
+    accent: "border-t-steel",
+    tagClass: "bg-steel/10 text-steel",
+    datePublished: "2026-12-03",
+    dateModified: "2026-12-03",
+    readingMinutes: 5,
+    image: "/images/pool/poignee-cylindre-porte-bois-nice.webp",
+    imageAlt: "Poignée et cylindre sur une porte d'entrée en bois, à Nice",
+  },
+  {
     href: "/blog/cylindre-standard-ou-haute-securite-nice/",
     title: "Cylindre standard ou haute sécurité : que choisir à Nice ?",
     excerpt:

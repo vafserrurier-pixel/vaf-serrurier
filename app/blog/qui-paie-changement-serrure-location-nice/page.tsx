@@ -229,6 +229,13 @@ export default function QuiPaieChangementSerrureLocationPage() {
                 </Link>{" "}
                 fiable à chaque nouveau bail.
               </p>
+              <p className="text-slate leading-relaxed mt-4">
+                Si vous êtes une agence, j&apos;ai rassemblé ce qu&apos;il faut prévoir pour un{" "}
+                <Link href="/blog/changement-serrure-entre-locataires-agence-nice/" className="text-steel underline">
+                  changement de serrure entre deux locataires
+                </Link>{" "}
+                dans un guide dédié.
+              </p>
             </div>
 
             <div>
