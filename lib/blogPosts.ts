@@ -23,6 +23,20 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    href: "/blog/serrurier-conciergerie-location-courte-duree-nice/",
+    title: "Conciergerie et location courte durée à Nice : clés perdues, serrures à changer entre deux séjours",
+    excerpt:
+      "Pour une conciergerie, l'essentiel côté serrurerie tient en trois points : des cylindres débrayables, pour qu'une clé oubliée à l'intérieur n'empêche pas d'ouvrir ; un compte exact des clés à chaque départ ; et un serrurier joignable 24h/24 pour le voyageur bloqué dehors le soir.",
+    category: "Conseil pratique",
+    accent: "border-t-steel",
+    tagClass: "bg-steel/10 text-steel",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    readingMinutes: 5,
+    image: "/images/pool/portail-cle-terrasse-toits-nice-vue.webp",
+    imageAlt: "Clé engagée dans le cylindre d'un portail de terrasse, au-dessus des toits à Nice",
+  },
+  {
     href: "/blog/changement-serrure-entre-locataires-agence-nice/",
     title: "Changement de serrure entre deux locataires à Nice : ce que les agences doivent prévoir",
     excerpt:

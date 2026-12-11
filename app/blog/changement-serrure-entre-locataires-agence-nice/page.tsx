@@ -214,6 +214,13 @@ export default function ChangementSerrureEntreLocatairesAgencePage() {
                 Vous avez déjà un serrurier habituel ? Vous pouvez aussi m&apos;appeler seulement en secours, le jour
                 où il ne répond pas.
               </p>
+              <p className={`${pClass} mt-3`}>
+                Pour les logements loués à la nuit, j&apos;ai écrit un guide à part sur la{" "}
+                <Link href="/blog/serrurier-conciergerie-location-courte-duree-nice/" className={linkClass}>
+                  serrurerie en conciergerie et location courte durée
+                </Link>
+                .
+              </p>
             </div>
 
             <div>
